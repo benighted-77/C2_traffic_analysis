@@ -1,0 +1,12 @@
+# Ignore PCAP files
+*.pcap
+
+# Ignore extracted data
+data/extracted/
+
+# Ignore validation results
+validation/results/
+
+# Python cache
+__pycache__/
+*.pyc
