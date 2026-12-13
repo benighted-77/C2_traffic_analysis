@@ -10,3 +10,4 @@ validation/results/
 # Python cache
 __pycache__/
 *.pyc
+venv/
