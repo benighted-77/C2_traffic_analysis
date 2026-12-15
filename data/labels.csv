@@ -1,0 +1,11 @@
+sample,dst_ip,dst_port,label,role
+lumma,153.92.1.49,443,c2,main C2 (whitepepper.su)
+lumma,153.92.1.49,80,c2,main C2 HTTP check-in
+lumma,80.97.160.24,443,malicious,follow-on download (holiday-forever.cc)
+lumma,104.21.9.36,443,malicious,follow-on download (communicationfirewall-security.cc)
+lumma,62.72.32.156,443,suspicious,C2-like contact (whooptm.cyou) - unconfirmed
+lumma,104.21.48.156,443,suspicious,pre-C2 site (megafilehub4.lat) - unconfirmed
+netsupport,45.131.214.85,443,c2,NetSupport C2 (plain HTTP on 443)
+warmcookie,72.5.43.29,80,c2,payload host + C2
+warmcookie,104.21.55.70,80,malicious,lure page (quote.checkfedexexp.com)
+warmcookie,172.67.170.159,443,malicious,lure download (business.checkfedexexp.com)
