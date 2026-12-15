@@ -23,6 +23,7 @@ Note: delivery stage not visible in this capture (infection happened before it s
 - Request: POST http://45.131.214[.]85/fakeurl.htm
 - User-Agent: NetSupport Manager/1.3
 - Server header: NetSupport Gateway/1.92
+- C2 domain: vadusa[.]xyz — DNS queries frames 1559, 1747; answer frame 2566 (44.889 s) → 45.131.214[.]85; C2 connection opens 2 ms later (stream 40). HTTP Host header then uses the raw IP.
 - Protocol: CMD=POLL check-in, then CMD=ENCD with encrypted DATA
 - Beacon timing: gaps ~60.1 s, constant 232-byte payload → almost no jitter
 
@@ -34,12 +35,14 @@ Note: delivery stage not visible in this capture (infection happened before it s
 | URI | /fakeurl.htm | C2 endpoint |
 | User-Agent | NetSupport Manager/1.3 | C2 client |
 | Server header | NetSupport Gateway/1.92 | C2 server |
+| Domain | vadusa[.]xyz | C2 domain (found via DNS by ioc_aggregator.py) |
 
 ## Detection ideas (→ Phase 5)
 - UA "NetSupport Manager": direct, low FP (unless the org uses NetSupport legitimately)
 - URI /fakeurl.htm
 - HTTP (not TLS) on port 443: protocol/port mismatch
 - Request body starts with CMD=POLL
+- DNS query for vadusa[.]xyz
 
 ## MITRE ATT&CK candidates
 - T1219 Remote Access Software: NetSupport Manager abused as a RAT

@@ -1,0 +1,30 @@
+sample,label,role,type,value,first_seen_s,count
+lumma,suspicious,pre-C2 site (megafilehub4.lat) - unconfirmed,domain,media.megafilehub4.lat,45.9,2
+lumma,suspicious,pre-C2 site (megafilehub4.lat) - unconfirmed,ip,104.21.48.156,45.9,1
+lumma,suspicious,C2-like contact (whooptm.cyou) - unconfirmed,domain,whooptm.cyou,90.4,2
+lumma,suspicious,C2-like contact (whooptm.cyou) - unconfirmed,ip,62.72.32.156,90.4,1
+lumma,c2,main C2 (whitepepper.su),domain,whitepepper.su,92.3,32
+lumma,c2,main C2 (whitepepper.su),ip,153.92.1.49,92.3,24
+lumma,c2,main C2 HTTP check-in,uri,/api/set_agent,95.3,4
+lumma,c2,main C2 HTTP check-in,user_agent,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",95.3,3
+lumma,c2,main C2 HTTP check-in,uri,/favicon.ico,96.5,2
+lumma,c2,main C2 HTTP check-in,user_agent,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36 Edg/144.0.0.0",103.2,3
+lumma,malicious,follow-on download (holiday-forever.cc),domain,holiday-forever.cc,122.8,2
+lumma,malicious,follow-on download (holiday-forever.cc),ip,80.97.160.24,122.8,1
+lumma,malicious,follow-on download (communicationfirewall-security.cc),domain,communicationfirewall-security.cc,126.5,3
+lumma,malicious,follow-on download (communicationfirewall-security.cc),ip,104.21.9.36,126.5,2
+netsupport,c2,NetSupport C2 (plain HTTP on 443),domain,vadusa.xyz,44.9,1
+netsupport,c2,NetSupport C2 (plain HTTP on 443),ip,45.131.214.85,44.9,1
+netsupport,c2,NetSupport C2 (plain HTTP on 443),uri,/fakeurl.htm,45.0,264
+netsupport,c2,NetSupport C2 (plain HTTP on 443),user_agent,NetSupport Manager/1.3,45.0,264
+warmcookie,malicious,lure page (quote.checkfedexexp.com),domain,quote.checkfedexexp.com,74.7,13
+warmcookie,malicious,lure page (quote.checkfedexexp.com),ip,104.21.55.70,74.7,2
+warmcookie,malicious,lure page (quote.checkfedexexp.com),uri,/managements,74.7,1
+warmcookie,malicious,lure page (quote.checkfedexexp.com),user_agent,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36 Edg/127.0.0.0",74.7,1
+warmcookie,malicious,lure page (quote.checkfedexexp.com),domain,business.checkfedexexp.com,100.2,3
+warmcookie,malicious,lure download (business.checkfedexexp.com),ip,172.67.170.159,100.2,1
+warmcookie,c2,payload host + C2,ip,72.5.43.29,134.8,342
+warmcookie,c2,payload host + C2,uri,/data/0f60a3e7baecf2748b1c8183ed37d1e4,135.9,2
+warmcookie,c2,payload host + C2,user_agent,Microsoft BITS/7.8,135.9,2
+warmcookie,c2,payload host + C2,uri,/,196.9,306
+warmcookie,c2,payload host + C2,user_agent,Mozilla / 5.0 (compatible; MSIE 6.0; Windows NT 5.1; SV1; .NET CLR 1.0.3705),196.9,306
