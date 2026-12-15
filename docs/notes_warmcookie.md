@@ -11,7 +11,7 @@
 | Time (s) | Stage | Evidence |
 |---|---|---|
 | ~74 | Lure page (fake FedEx) | HTTP to 104.21.55[.]70 (Cloudflare), Host quote.checkfedexexp[.]com, browser UA (Edge 127) |
-| ~100 | Download over TLS from same lure domain | 172.67.170[.]159 (Cloudflare), SNI business.checkfedexexp[.]com, ~1.5 MB |
+172.67.170.159 (Cloudflare), SNI business.checkfedexexp.com, ~1.5 MB; non-browser client (JA4 t13d201100_2b729b4bf6f3_9e7b989ebec8, no ALPN, shared with 19 benign Windows connections)
 | 135.9 | Payload download via BITS | HEAD + GET /data/0f60a3e7baecf2748b1c8183ed37d1e4 to 72.5.43[.]29:80, UA "Microsoft BITS/7.8", ~166 kB |
 | 196.9 | First C2 check-in | GET / to 72.5.43[.]29:80 |
 | 197–199 | Upload to C2 | 3× POST /, ~317 kB sent by victim |
@@ -19,7 +19,7 @@
 
 ## C2
 - Server: 72.5.43[.]29:80 — plain HTTP, raw IP (Host header = IP, no domain)
-- Pattern: new short TCP connection per check-in (~0.4 s, ~9–11 frames, ~1.2 kB), ~200 connections
+- Pattern: new short TCP connection per check-in (~0.4 s, ~ 9–11 frames, ~ 1.2 kB), ~ 305 connections (306 requests)
 - Methods: GET / (beacon), POST / (upload)
 - User-Agent: "Mozilla / 5.0 (compatible; MSIE 6.0; Windows NT 5.1; SV1; .NET CLR 1.0.3705)"
   - malformed: spaces around "/" (real browsers send "Mozilla/5.0")

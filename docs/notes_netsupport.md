@@ -26,6 +26,7 @@ Note: delivery stage not visible in this capture (infection happened before it s
 - C2 domain: vadusa[.]xyz — DNS queries frames 1559, 1747; answer frame 2566 (44.889 s) → 45.131.214[.]85; C2 connection opens 2 ms later (stream 40). HTTP Host header then uses the raw IP.
 - Protocol: CMD=POLL check-in, then CMD=ENCD with encrypted DATA
 - Beacon timing: gaps ~60.1 s, constant 232-byte payload → almost no jitter
+- No TLS on the C2 (plain HTTP on 443) → JA3/JA4 not applicable
 
 ## IOCs
 | Type | Value | Role |
