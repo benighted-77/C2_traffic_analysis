@@ -1,0 +1,4 @@
+sample,family,type,victim_ip,lan
+lumma,Lumma Stealer,stealer,10.1.21.58,10.1.21.0/24
+netsupport,NetSupport RAT,rat,10.2.28.88,10.2.28.0/24
+warmcookie,WarmCookie,loader,10.8.15.133,10.8.15.0/24
